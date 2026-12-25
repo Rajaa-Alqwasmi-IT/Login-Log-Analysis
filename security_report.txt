@@ -1,0 +1,9 @@
+LOGIN SECURITY REPORT
+=====================
+
+Total Login Attempts: 15
+Successful Logins: 6
+Failed Logins: 9
+
+Security Alerts:
+Suspicious IP: 192.168.1.50 - 5 failed attempts within 10 minutes
